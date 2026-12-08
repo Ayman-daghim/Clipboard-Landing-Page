@@ -40,7 +40,12 @@ Clipboard-Landing-Page/
 
 ### Mobile Design
 
-![Clipboard Landing Page - Mobile View](images/screenshot-mobile.png)
+![Clipboard Landing Page - Mobile View](design/screenshot-mobile.png)
+
+## Links
+
+- **Live Site:** [View Live Site](https://ayman-daghim.github.io/Product-Preview-Component/)
+- **Frontend Mentor Challenge:** [View Challenges](https://www.frontendmentor.io/solutions/clipboard-landing-page-MtZ6CCUZnt)
 
 ## Technologies Used
 
