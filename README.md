@@ -44,7 +44,7 @@ Clipboard-Landing-Page/
 
 ## Links
 
-- **Live Site:** [View Live Site](https://ayman-daghim.github.io/Product-Preview-Component/)
+- **Live Site:** [View Live Site](https://ayman-daghim.github.io/Clipboard-Landing-Page/)
 - **Frontend Mentor Challenge:** [View Challenges](https://www.frontendmentor.io/solutions/clipboard-landing-page-MtZ6CCUZnt)
 
 ## Technologies Used
